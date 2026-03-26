@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Industrial Theme Overrides from original index.html */
+.text-safety-orange { color: #f97316; }
+.bg-safety-orange { background-color: #f97316; }
+.border-safety-orange { border-color: #f97316; }
